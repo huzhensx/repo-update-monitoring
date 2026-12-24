@@ -12,15 +12,15 @@
     "url": "https://github.com/LAVARONG/ImageForge/releases/tag/1.1.0"
   },
   "genspark-ai/genoffice": {
-    "tag": "v0.15.259",
-    "published_at": "2026-12-21T20:48:21Z",
-    "name": "GenOffice v0.15.259",
-    "url": "https://github.com/genspark-ai/genoffice/releases/tag/v0.15.259"
+    "tag": "v0.15.549",
+    "published_at": "2026-12-24T15:31:04Z",
+    "name": "GenOffice v0.15.549",
+    "url": "https://github.com/genspark-ai/genoffice/releases/tag/v0.15.549"
   },
   "wechat_windows": {
     "version": "4.2.2"
   },
   "wetype_windows": {
-    "version": "3.0.4.27"
+    "version": "3.0.5.10"
   }
 }
